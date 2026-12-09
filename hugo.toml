@@ -1,0 +1,97 @@
+baseURL = "https://tatyanacoelho.github.io/Portif-lio/"
+title = "Tatyana Coelho"
+theme = "PaperMod"
+defaultContentLanguage = "pt-br"
+defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
+
+[languages.pt-br]
+locale = "pt-BR"
+label = "Português"
+weight = 1
+
+[[languages.pt-br.menu.main]]
+name = "Sobre"
+url = "sobre/"
+weight = 10
+
+[[languages.pt-br.menu.main]]
+name = "Projetos"
+url = "projetos/"
+weight = 20
+
+[[languages.pt-br.menu.main]]
+name = "Declaração profissional"
+url = "projetos/01-declaracao-profissional/"
+weight = 30
+
+[languages.pt-br.params.profileMode]
+enabled = true
+title = "Tatyana Coelho"
+subtitle = "Governança, compliance, privacidade e segurança cibernética"
+
+[[languages.pt-br.params.profileMode.buttons]]
+name = "Projetos"
+url = "projetos/"
+
+[[languages.pt-br.params.profileMode.buttons]]
+name = "Sobre"
+url = "sobre/"
+
+[[languages.pt-br.params.profileMode.buttons]]
+name = "Declaração profissional"
+url = "projetos/01-declaracao-profissional/"
+
+[languages.en]
+locale = "en-US"
+label = "English"
+weight = 2
+title = "Tatyana Coelho"
+
+[[languages.en.menu.main]]
+name = "About"
+url = "sobre/"
+weight = 10
+
+[[languages.en.menu.main]]
+name = "Projects"
+url = "projetos/"
+weight = 20
+
+[[languages.en.menu.main]]
+name = "Professional statement"
+url = "projetos/01-declaracao-profissional/"
+weight = 30
+
+[languages.en.params.profileMode]
+enabled = true
+title = "Tatyana Coelho"
+subtitle = "Governance, compliance, privacy, and cybersecurity"
+
+[[languages.en.params.profileMode.buttons]]
+name = "Projects"
+url = "projetos/"
+
+[[languages.en.params.profileMode.buttons]]
+name = "About"
+url = "sobre/"
+
+[[languages.en.params.profileMode.buttons]]
+name = "Professional statement"
+url = "projetos/01-declaracao-profissional/"
+
+[params]
+description = "Professional portfolio focused on governance, compliance, privacy, and cybersecurity."
+defaultTheme = "auto"
+displayFullLangName = true
+ShowBreadCrumbs = true
+ShowReadingTime = true
+ShowShareButtons = false
+ShowPostNavLinks = true
+
+[params.assets]
+favicon = "favicon.svg"
+favicon16x16 = "favicon-16x16.png"
+favicon32x32 = "favicon-32x32.png"
+apple_touch_icon = "apple-touch-icon.png"
+safari_pinned_tab = "safari-pinned-tab.svg"
